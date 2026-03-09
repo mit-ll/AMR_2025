@@ -1,0 +1,16 @@
+# Copyright 2025, MASSACHUSETTS INSTITUTE OF TECHNOLOGY
+# Subject to FAR 52.227-11 – Patent Rights – Ownership by the Contractor (May 2014).
+# See LICENSE.txt
+
+
+# get ESM_embeddings
+
+#CARD proteins
+source activate diffdock
+python get_embeddings.py CARD/card-data/clean_merged_protein_files.fasta CARD_embeddings # see ESM folder
+python convert_embeddings_to_csv.py CARD_embeddings # see ESM folder
+
+#DBGWAS proteins
+source activate diffdock
+python get_embeddings.py clean_DBGWAS_BVBRC_genomes_4_11_25.fasta clean_DBGWAS_BVBRC_genomes_4_11_25_embeddings
+python convert_embeddings_to_csv.py clean_DBGWAS_BVBRC_genomes_4_11_25_embeddings
