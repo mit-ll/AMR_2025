@@ -20,7 +20,9 @@ https://github.com/gnina/gnina
 
 ## Attribution Appreciated
 
-Please use this DOI number reference, published on Zenodo, when citing the software: #need to add
+Please use this DOI number reference, published on Zenodo, when citing the software: 
+[![DOI](https://zenodo.org/badge/1129097382.svg)](https://doi.org/10.5281/zenodo.18927195)
+
 
 ## Disclaimer
 
